@@ -26,3 +26,4 @@
 * [紅の砂漠](/others/game/crimson_desert.html)
 * [Mortal Shell 2](/others/game/mortal_shell2.html)
 * [Starfield](/others/game/starfield.html)
+* [Path of Exile 2](/others/game/path_of_exile2.html)
